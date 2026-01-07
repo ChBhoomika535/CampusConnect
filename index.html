@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Compass</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>🧭 Campus Compass</h1>
+            <p class="subtitle">Your one-stop resource for college success</p>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tabs">
+            <button class="tab-btn active" data-tab="tips">Tips</button>
+            <button class="tab-btn" data-tab="add-tip">Add Tip</button>
+            <button class="tab-btn" data-tab="links">College Links</button>
+        </nav>
+
+        <!-- Tips Section -->
+        <section id="tips" class="tab-content active">
+            <h2>Student Survival Tips</h2>
+            <div id="tips-container" class="tips-grid">
+                <!-- Tips will be dynamically inserted here -->
+            </div>
+            <div id="empty-state" class="empty-state">
+                <p>📝 No tips yet. Be the first to add one!</p>
+            </div>
+        </section>
+
+        <!-- Add Tip Section -->
+        <section id="add-tip" class="tab-content">
+            <h2>Share Your Tip</h2>
+            <form id="tip-form" class="tip-form">
+                <div class="form-group">
+                    <label for="category">Category:</label>
+                    <select id="category" name="category" required>
+                        <option value="">Select a category</option>
+                        <option value="Academics">Academics</option>
+                        <option value="Exams">Exams</option>
+                        <option value="Hostels">Hostels</option>
+                        <option value="Placements">Placements</option>
+                        <option value="Mental Health">Mental Health</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="tip-text">Your Tip:</label>
+                    <textarea id="tip-text" name="tip-text" rows="5" placeholder="Share your valuable tip here..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Add Tip</button>
+            </form>
+        </section>
+
+        <!-- College Links Section -->
+        <section id="links" class="tab-content">
+            <h2>Important College Websites</h2>
+            <div id="links-container" class="links-container">
+                <!-- Links will be dynamically inserted here -->
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>A one-page college utility for tips and resources</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
